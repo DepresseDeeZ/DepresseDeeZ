@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/91ad7b7d-05ef-4a31-90ae-ff137735242b" alt="Umang Raval Banner" width="100%" />
+<img src="./assets/banner.jpg" alt="umang raval — full-stack · ai automation · web security" width="100%" />
 
 <br />
-
-<h1>umang raval</h1>
-
-<p><code>full-stack · ai automation · web security · building from paderborn, de</code></p>
 
 <p>
   <a href="https://umangraval.me"><img src="https://img.shields.io/badge/portfolio-umangraval.me-00e599?style=flat-square&labelColor=0d1117" alt="Portfolio" /></a>
@@ -25,7 +21,7 @@
 <table>
 <tr>
 <td width="160" align="center" valign="middle">
-  <img src="https://github.com/user-attachments/assets/94174bc0-3cec-490e-a199-176693b22503" width="136" height="136" alt="Umang Raval" />
+  <img src="./assets/avatar.jpg" width="140" height="140" alt="Umang Raval" />
 </td>
 <td valign="middle">
 
